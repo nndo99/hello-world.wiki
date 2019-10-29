@@ -4,4 +4,4 @@
 ngefactura, pone a disposición para los desarrolladores una API, la cual permite integrarse con nuestra aplicación y utilizar los servicios de facturación electrónica, emisión recepción, así como también información propia de nuestro sistema, como por ejemplo stock, lista de clientes, entre otras y comunicación a diferentes programas (e-commerce)
 
 Se generará un ambiente de desarrollo, para que puedan probar los métodos y funciones, para ello deben tener una cuenta y token/password, la cual pueden solicitar en
-[google](www.google.cl)
+[google](https://www.google.com/)
