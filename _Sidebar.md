@@ -1,1 +1,1 @@
-1. [Ir a google](www.google.cl)
+* [Ir a google](www.google.cl)
