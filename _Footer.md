@@ -1,3 +1,0 @@
-primer custom footer
-
-ffshhdshfkhsakfhjshfjkhdsk
